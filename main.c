@@ -2,15 +2,12 @@
 
 #include <stdio.h>
 #include "lib/cs50.h"
-#include "alerta.h"
+#include "cartao.h"
 
 int main()
 {
-    int quant; 
-    do
-    {
-        quant = get_int("Quantos alertas deseja emitir? ");
-    } while (quant < 0);
+    long long num = get_long_long("Numero: ");
 
-    emitir_alerta(quant);
+    string resp = verificar_cartao(num);
+    printf("%s\n", resp);
 }
