@@ -1,6 +1,6 @@
 CC := gcc
 CFLAGS := -Wall -Wextra -Werror 
-CLIBS := lib/cs50.c -Ilib
+CLIBS := alerta.c lib/cs50.c -Ilib
 
-%: %.c
-	$(CC) $(CFLAGS) $< ${CLIBS} -o $@
+main: main.c
+	$(CC) $(CFLAGS) $< ${CLIBS} -o alerta
