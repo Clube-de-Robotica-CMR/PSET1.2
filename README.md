@@ -1,23 +1,21 @@
-# Alerta! 🚨
+# Área do Quadrado 📐
 
-Se você já entendeu como as funções funcionam, vamos colocar esse conhecimento em prática de forma modular. Desta vez, o objetivo não é apenas resolver o problema, mas organizar o seu código como se estivesse criando uma ferramenta reutilizável por outros programadores.
+Neste desafio, vamos subir um degrau. Além de criar uma função para organizar o seu código, você aprenderá a fazer com que uma função devolva um valor processado para quem a chamou.
 
 ## Especificação
-Diferente dos desafios anteriores, você não escreverá a função main. Ela já existe no repositório. Seu trabalho é criar a "biblioteca" que a main utiliza:
+Utilizando os arquivos já preparados no seu repositório, você deve implementar uma lógica que calcule a área de um quadrado. A função `main` ficará responsável por interagir com o usuário, enquanto a sua biblioteca cuidará do cálculo:
 
-1. **alerta.h**: Crie este arquivo e declare o protótipo da função:
-   - void emitir_alerta(int n);
-2. **alerta.c**: Crie este arquivo e implemente a lógica da função:
-   - A função deve receber um número inteiro n.
-   - Deve utilizar um loop para imprimir a mensagem "BIP!" exatamente n vezes (uma por linha).
+1. **geometria.h**: Crie este arquivo e declare o protótipo da função:
+   - int calcular_area(int lado);
+2. **geometria.c**: Crie este arquivo e implemente a lógica:
+   - A função deve receber um número inteiro `lado`.
+   - Deve retornar o valor da área (lado * lado) para a função `main`.
 
 ## Demonstração
-Ao compilar o seu código com a nossa main.c (digitando `make main`), o resultado esperado no terminal será:
+Ao compilar o seu código com a `main.c` fornecida (digitando `make main`), o programa deverá comportar-se desta forma:
 
 ```bash
-$ ./alerta
-Quantos alertas deseja emitir? 3
-BIP! 
-BIP! 
-BIP! 
+$ ./geometria
+Lado: 5
+Area do quadrado: 25
 ```

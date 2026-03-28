@@ -2,15 +2,16 @@
 
 #include <stdio.h>
 #include "lib/cs50.h"
-#include "alerta.h"
+#include "geometria.h"
 
 int main()
 {
-    int quant; 
+    int lado; 
     do
     {
-        quant = get_int("Quantos alertas deseja emitir? ");
-    } while (quant < 0);
+        lado = get_int("Lado: ");
+    } while (lado < 0);
 
-    emitir_alerta(quant);
+    int area = calcular_area(lado);
+    printf("Area do quadrado: %i\n", area);
 }
