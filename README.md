@@ -1,23 +1,22 @@
-# Alerta! 🚨
+# Dinheiro 🪙
 
-Se você já entendeu como as funções funcionam, vamos colocar esse conhecimento em prática de forma modular. Desta vez, o objetivo não é apenas resolver o problema, mas organizar o seu código como se estivesse criando uma ferramenta reutilizável por outros programadores.
+Algoritmos gananciosos (greedy algorithms) são aqueles que, a cada passo, fazem a escolha que parece ser a melhor naquele momento. No caso de dar o troco, a melhor escolha é sempre usar a maior moeda possível para reduzir o valor restante o mais rápido possível.
 
 ## Especificação
-Diferente dos desafios anteriores, você não escreverá a função main. Ela já existe no repositório. Seu trabalho é criar a "biblioteca" que a main utiliza:
+Implemente, em um arquivo chamado `dinheiro.c`, uma biblioteca que calcula o número mínimo de moedas necessárias para dar um troco. A `main.c` já lidará com o `get_int` e o `printf`, você só precisa focar na lógica:
 
-1. **alerta.h**: Crie este arquivo e declare o protótipo da função:
-   - void emitir_alerta(int n);
-2. **alerta.c**: Crie este arquivo e implemente a lógica da função:
-   - A função deve receber um número inteiro n.
-   - Deve utilizar um loop para imprimir a mensagem "BIP!" exatamente n vezes (uma por linha).
+1. **dinheiro.h**: Crie este arquivo e declare o protótipo:
+   - `int calcular_moedas(int centavos);`
+2. **dinheiro.c**: Implemente a função que:
+   - Receba um valor inteiro de centavos (ex: 25, 50, 75).
+   - Calcule quantas moedas de **25**, **10**, **5** e **1** centavo são necessárias.
+   - Retorne o **total somado** de moedas.
 
 ## Demonstração
-Ao compilar o seu código com a nossa main.c (digitando `make main`), o resultado esperado no terminal será:
+O programa, ao utilizar sua função, deve se comportar assim:
 
 ```bash
-$ ./alerta
-Quantos alertas deseja emitir? 3
-BIP! 
-BIP! 
-BIP! 
+$ ./dinheiro
+Troco devido: 70
+4
 ```

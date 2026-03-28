@@ -2,15 +2,16 @@
 
 #include <stdio.h>
 #include "lib/cs50.h"
-#include "alerta.h"
+#include "dinheiro.h"
 
 int main()
 {
-    int quant; 
+    int troco; 
     do
     {
-        quant = get_int("Quantos alertas deseja emitir? ");
-    } while (quant < 0);
+        troco = get_int("Troco devido: ");
+    } while (troco < 0);
 
-    emitir_alerta(quant);
+    int moedas = calcular_moedas(troco);
+    printf("%i\n", moedas);
 }
